@@ -1,10 +1,11 @@
-package com.krakdev.peliculas.controllers;
+package com.krakedev.peliculas.controllers;
 
-import com.krakdev.peliculas.entidades.Pelicula;
-import com.krakdev.peliculas.services.ServicioPelicula;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+
+import com.krakedev.peliculas.entidades.Pelicula;
+import com.krakedev.peliculas.services.ServicioPelicula;
 
 import java.util.List;
 

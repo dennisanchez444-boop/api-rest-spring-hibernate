@@ -1,9 +1,10 @@
-package com.krakdev.peliculas.services;
+package com.krakedev.peliculas.services;
 
-import com.krakdev.peliculas.entidades.Pelicula;
-import com.krakdev.peliculas.repository.PeliculaRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+
+import com.krakedev.peliculas.entidades.Pelicula;
+import com.krakedev.peliculas.repository.PeliculaRepository;
 
 import java.util.List;
 import java.util.Optional;
